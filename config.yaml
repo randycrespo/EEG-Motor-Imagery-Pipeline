@@ -1,0 +1,4 @@
+# Runtime configuration for the EEG Motor Imagery Pipeline.
+# Update dataset_root to point to your local copy of the PhysioNet
+# EEG Motor Movement/Imagery Dataset.
+dataset_root: "C:/Datasets/EEG_Motor_Movement_Imagery_Dataset"

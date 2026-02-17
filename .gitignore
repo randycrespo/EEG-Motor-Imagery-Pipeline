@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated outputs (keep sample results tracked)
+outputs/figures/*
+outputs/metrics/*
+!outputs/sample_results/**
